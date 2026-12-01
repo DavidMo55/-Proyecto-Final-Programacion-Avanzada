@@ -1,0 +1,14 @@
+test_busqueda_presente_ausente_vacia (test_modelos.Modelos.test_busqueda_presente_ausente_vacia) ... ok
+test_cache_y_errores_atomicos (test_modelos.Modelos.test_cache_y_errores_atomicos) ... ok
+test_contratos (test_modelos.Modelos.test_contratos) ... ok
+test_distancias_conocidas_y_equivalencia (test_modelos.Modelos.test_distancias_conocidas_y_equivalencia) ... ok
+test_fft_impar_par_dc_nyquist (test_modelos.Modelos.test_fft_impar_par_dc_nyquist) ... ok
+test_modelos_sin_dependencias_graficas (test_modelos.Modelos.test_modelos_sin_dependencias_graficas) ... ok
+test_oscilador (test_modelos.Modelos.test_oscilador) ... ok
+test_slots_y_vistas (test_modelos.Modelos.test_slots_y_vistas) ... ok
+test_svd_identidad_error (test_modelos.Modelos.test_svd_identidad_error) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.061s
+
+OK

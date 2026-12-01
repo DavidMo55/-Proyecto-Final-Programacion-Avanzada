@@ -1,0 +1,6 @@
+{
+  "ndarray_bytes": 80000,
+  "lista_bytes_estimados": 360056,
+  "slice_comparte": true,
+  "copia_comparte": false
+}

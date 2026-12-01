@@ -1,0 +1,6 @@
+GNU Octave 10.3.0
+Fecha: 2026-12-01 18:14:58
+PASS distancias conocidas y equivalencia 2D/3D; busquedas hasta 10000000, presentes y ausentes.
+PASS FFT par/impar, pico 440 Hz, 100 escalas sin recalculo; validacion Nyquist; oscilador y energia.
+PASS SVD, identidad del error, cache 1-1-2-3 y liberacion.
+TODAS LAS PRUEBAS CORRECTAS

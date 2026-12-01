@@ -1,0 +1,17 @@
+{
+  "svd_n100_k7": {
+    "error": 0.8765838267820706,
+    "reduccion": 85.92999999999999,
+    "arreglos_bytes": 320800
+  },
+  "fft": {
+    "pico_hz": 440,
+    "amplitud": 0.9999999999999998
+  },
+  "memoria": {
+    "rss_inicio_mib": 173.328125,
+    "rss_final_mib": 125.390625,
+    "trazado_inicio": 96,
+    "trazado_final": 3904
+  }
+}

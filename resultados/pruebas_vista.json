@@ -1,0 +1,13 @@
+{
+  "entorno": "jsdom 26.1.0; DOM sin motor de composición visual",
+  "pruebas": [
+    "Distancias: resultados y SVG generados",
+    "busqueda: eventos, respuesta y gráficas DOM correctos",
+    "fft: eventos, respuesta y gráficas DOM correctos",
+    "oscilador: eventos, respuesta y gráficas DOM correctos",
+    "svd: eventos, respuesta y gráficas DOM correctos",
+    "Validación: error visible para fs=880",
+    "Restablecimiento: parámetros y resultado nominal recuperados",
+    "Liberación: exportación de resultado anterior deshabilitada"
+  ]
+}

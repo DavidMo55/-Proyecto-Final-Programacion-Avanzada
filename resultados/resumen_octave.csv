@@ -1,0 +1,7 @@
+metrica,valor
+fft_pico_hz,440
+fft_amplitud,1
+oscilador_x0,1
+oscilador_v0,3
+svd_error_n100_k7,0.8765838267820717
+svd_reduccion_pct,85.929999999999993

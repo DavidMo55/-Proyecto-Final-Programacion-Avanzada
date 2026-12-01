@@ -1,0 +1,10 @@
+.venv/
+.build/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+secrets.toml
+distribucion/
+Reporte_Proyecto_Final.pdf
+ProyectoFinal_Entrega.zip

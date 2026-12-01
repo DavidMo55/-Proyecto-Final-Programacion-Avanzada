@@ -1,0 +1,36 @@
+[
+  {
+    "prueba": "binario_reubicado_autoprueba",
+    "resultado": "SELF-TEST OK: modelo y recursos incluidos"
+  },
+  {
+    "prueba": "recursos_HTTP",
+    "resultado": "HTML, JS y CSS incluidos; código 200"
+  },
+  {
+    "prueba": "búsqueda_10_millones",
+    "resultado": "índice 9999999; profundidad 24"
+  },
+  {
+    "prueba": "100_escalas_FFT",
+    "resultado": "contador constante en 1; pico 440 Hz"
+  },
+  {
+    "prueba": "entradas_inválidas_y_reinicio_nominal",
+    "resultado": "HTTP 400; modelo válido conservado"
+  },
+  {
+    "prueba": "cache_SVD",
+    "resultado": [
+      1,
+      1,
+      2,
+      2,
+      3
+    ]
+  },
+  {
+    "prueba": "equivalencia_C++_Python_20_distancias",
+    "error_maximo": 1.4210854715202004e-14
+  }
+]
